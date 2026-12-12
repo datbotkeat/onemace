@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.onemace.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["HopperBlockEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
